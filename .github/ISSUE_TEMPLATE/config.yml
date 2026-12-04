@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Mantis Store & Downloads
+    url: https://mantis.zax4r0.dev/downloads
+    about: Download official releases, manage licenses, and browse plugins.
